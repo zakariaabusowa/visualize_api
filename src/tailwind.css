@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    color: rgb(241 245 249);
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.16), transparent 30%),
+      radial-gradient(circle at 88% 76%, rgba(168, 85, 247, 0.12), transparent 32%),
+      linear-gradient(180deg, #030b18 0%, #020817 100%);
+  }
+}
